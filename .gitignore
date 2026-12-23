@@ -1,0 +1,11 @@
+# Documentation-only publication candidate: allowlist reviewed filenames.
+# Do not force-add private files. Review any change to this allowlist.
+/*
+!/.gitignore
+!/README.md
+!/docs/
+/docs/*
+!/docs/technical-assessment.md
+!/docs/grc-assessment.md
+!/docs/executive-brief.pdf
+!/docs/portfolio-case-study.md
